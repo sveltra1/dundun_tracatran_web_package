@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DUNDUN TRACATRÁN - Ritmo y movimiento colectivo</title>
+  <meta name="description" content="Propuesta web navegable de DUNDUN TRACATRÁN y BESET Collective." />
+  <link rel="stylesheet" href="styles_web_v5.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#inicio" aria-label="Volver al inicio">
+        <img alt="Logo DUNDUN TRACATRÁN" class="logo" src="images/logo.png" onerror="handleImageFallback(this)" />
+        <div class="brand-copy">
+          <h2 class="brand-title">DUNDUN TRACATRÁN</h2>
+          <div class="eyebrow">Ritmo y movimiento colectivo</div>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menú de navegación">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav aria-label="Navegación principal" class="nav" id="siteNav">
+        <a href="#propuesta">Propuesta</a>
+        <a href="#formatos">Formatos</a>
+        <a href="#experiencias">Experiencias</a>
+        <a href="#presupuestos">Presupuestos</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#referencias">Referencias</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="inicio">
+      <div class="hero-grid">
+        <div class="hero-copy glass">
+          <div class="kicker">Animación cultural participativa</div>
+          <h1>DUNDUN TRACATRÁN</h1>
+          <div class="subtitle">Ritmo y movimiento colectivo</div>
+          <p class="lead">
+            Propuesta de animación y espectáculo pensada para transformar eventos públicos en experiencias vibrantes,
+            inclusivas y participativas mediante percusión corporal, Dundun Dance, improvisación y dirección colectiva.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Fiestas populares</span>
+            <span class="pill">Celebraciones municipales</span>
+            <span class="pill">Eventos culturales</span>
+            <span class="pill">Team building</span>
+            <span class="pill">Todo público</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#formatos">Ver formatos</a>
+            <a class="btn btn-secondary" href="#contacto">Reservar / contactar</a>
+          </div>
+        </div>
+
+        <div class="hero-media media-frame hero-video-frame" data-fallback="">
+          <div class="hero-video-player" data-hero-video-player>
+            <video class="hero-video" src="images/dundunTracatran.mp4" autoplay muted loop playsinline preload="auto"></video>
+            <button class="hero-video-overlay" type="button" aria-label="Activar sonido y mostrar controles">
+              <span class="hero-video-overlay-inner">Toca para activar sonido</span>
+            </button>
+          </div>
+          <div class="hero-badge"><strong>Objetivo:</strong> invitar al público a formar parte activa de una marea de ritmo, movimiento y alegría.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="propuesta">
+      <div class="section-head">
+        <h2>Propuesta</h2>
+        <p>Una experiencia adaptable a plazas, ferias, escenarios y espacios públicos, sin necesidad de experiencia previa.</p>
+      </div>
+
+      <div class="proposal-grid">
+        <article class="panel glass">
+          <h3>¿Qué ofrece?</h3>
+          <ul class="checklist">
+            <li><span class="check">✓</span><div><strong>Percusión corporal:</strong> juego, voz, palmas y movimiento como punto de entrada accesible e inclusivo.</div></li>
+            <li><span class="check">✓</span><div><strong>Dundun Dance:</strong> danza y percusión simultánea con tambores de gran impacto visual y sonoro.</div></li>
+            <li><span class="check">✓</span><div><strong>Lenguaje de ritmo con señas:</strong> dirección colectiva en tiempo real para coordinar, improvisar y crear comunidad.</div></li>
+            <li><span class="check">✓</span><div><strong>Adaptabilidad:</strong> ajuste de ritmos, intensidad, duración y formato según público y contexto.</div></li>
+          </ul>
+        </article>
+
+        <article class="quote-panel">
+          <div class="quote-copy">
+            <h3>Ideal para niños, jóvenes y adultos</h3>
+            <p>
+              Un enfoque simple, estimulante y participativo que invita a entrar al juego desde el mismo nivel.
+              Puede funcionar como taller, como show o como una combinación de ambos para cerrar el evento con un momento potente y memorable.
+            </p>
+          </div>
+          <div class="quote-video">
+            <div class="video-poster-player" data-video-player>
+              <video src="images/conciencia.mp4" loop controls playsinline preload="metadata" poster="images/conciencia.jpg"></video>
+              <button class="video-cover" type="button" aria-label="Reproducir vídeo">
+                <img class="video-cover-image" src="images/conciencia.png" alt="Portada del vídeo Conciencia Rítmica" onerror="handleImageFallback(this)" />
+                <img class="video-play-icon" src="images/play.png" alt="Play" onerror="this.style.display='none'" />
+              </button>
+            </div>
+          </div>
+
+ <!--          <div class="embed-shell tall-embed">
+            <div class="embed-head">
+              <span>Conciencia Rítmica · Reel</span>
+              <a href="https://www.instagram.com/reel/C4h8x0vN9vl/?igsh=MTFta2N4c3Y3Y3BvZA==" target="_blank" rel="noopener noreferrer">Abrir en Instagram</a>
+            </div>
+            <div class="embed-frame insta-lazy" data-src="https://www.instagram.com/reel/C4h8x0vN9vl/embed/captioned/">
+              <div class="embed-placeholder">Cargando vídeo vertical…</div>
+            </div>
+          </div> -->
+        </article>
+      </div>
+    </section>
+
+    <section id="formatos">
+      <div class="section-head">
+        <h2>Formatos disponibles</h2>
+        <p>Todos los formatos pueden adaptarse al espacio, al número de participantes y al tipo de celebración.</p>
+      </div>
+
+      <div class="formats-grid">
+        <article class="format-card glass">
+          <div class="format-head">
+            <span class="format-number">1</span>
+            <div>
+              <h3>Conciencia Rítmica</h3>
+              <div class="format-subtitle">Animación bodypercussion, danza y voz</div>
+              <div class="format-meta">Duración: 1h / 1:30h</div>
+            </div>
+          </div>
+          <div class="format-media media-frame" data-fallback="Conciencia Rítmica">
+            <img alt="Taller de conciencia rítmica" src="images/image5.jpeg" onerror="handleImageFallback(this)" />
+          </div>
+          <div class="format-copy boxed-copy">
+            <p>Este taller propone un viaje de exploración rítmica a través del juego, movimientos de danza, percusión corporal con método BAPNE, activación y juegos vocales, y muchas dinámicas de psicomotricidad.</p>
+            <div class="meta-row">
+              <span class="tag">Exploración rítmica</span>
+              <span class="tag">Juego y movimiento</span>
+              <span class="tag">Todo público</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="format-card glass">
+          <div class="format-head">
+            <span class="format-number">2</span>
+            <div>
+              <h3>Taller Bodypercussion + Dun Dun Dance</h3>
+              <div class="format-subtitle">Danza y percusión: ¡A TODO RITMO!</div>
+              <div class="format-meta">Duración: 1h / 1:30h</div>
+            </div>
+          </div>
+          <div class="format-media media-frame" data-fallback="Taller Bodypercussion + Dun Dun Dance">
+            <img alt="Taller con danza y percusión" src="images/image4.jpg" onerror="handleImageFallback(this)" />
+          </div>
+          <div class="format-copy boxed-copy">
+            <p>¡Añadimos la increíble experiencia de tocar tambores en vivo! El público pasa a formar parte del show tocando instrumentos facilitados por la organización para crear composiciones simples, potentes y bailables, con movimientos de raíz africana.</p>
+            <div class="meta-row">
+              <span class="tag">Instrumentos en vivo</span>
+              <span class="tag">Participativo</span>
+              <span class="tag">Potente y bailable</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="format-card glass">
+          <div class="format-head">
+            <span class="format-number">3</span>
+            <div>
+              <h3>B. SET - Actuación musical</h3>
+              <div class="format-subtitle">Banda Multiformato Participativa</div>
+              <div class="format-meta">4 artistas · Duración: 1h / 1:15h</div>
+            </div>
+          </div>
+          <div class="format-media media-frame media-frame-tall" data-fallback="B. SET - Actuación musical">
+            <img alt="B. SET en directo con cuerpo e instrumentos visibles" src="images/bsetbishes.jpg" onerror="handleImageFallback(this)" />
+          </div>
+          <div class="format-copy boxed-copy">
+            <p>Con formatos de sólo percusión pasacalles hasta otros full-melódico y/o electrónicos de escenario, y eclécticas colaboraciones, este vivo cuarteto trae la celebración allá donde va.</p>
+            <div class="meta-row">
+              <span class="tag">Show dinámico</span>
+              <span class="tag">Pasacalles o escenario</span>
+              <span class="tag">Final de impacto</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="format-card glass">
+          <div class="format-head">
+            <span class="format-number">4</span>
+            <div>
+              <h3>BESET COLLECTIVE FULL Experience</h3>
+              <div class="format-subtitle">Actuación musical participativa</div>
+              <div class="format-meta">8 a 12 artistas · Duración: 1:30h</div>
+            </div>
+          </div>
+          <div class="format-media media-frame" data-fallback="BESET Collective Full Experience">
+            <img alt="BESET Collective Full Experience" src="images/beset.jpg" onerror="handleImageFallback(this)" />
+          </div>
+          <div class="format-copy boxed-copy">
+            <p>Despliegue escénico completo de BESET Collective, colectivo nacido en Ibiza en 2019, con percusión, voces e instrumentos melódicos. Combina espectáculo vibrante, improvisación, danza y participación masiva del público.
+</p>
+            <div class="meta-row">
+              <span class="tag">Gran formato</span>
+              <span class="tag">Experiencia completa</span>
+              <span class="tag">Multidisciplinar</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiencias">
+      <div class="section-head">
+        <h2>Experiencias en vídeo</h2>
+        <p>Una muestra rápida de la energía, la participación y el alcance escénico de las propuestas.</p>
+      </div>
+
+      <div class="video-grid">
+        <article class="video-card glass">
+          <div class="video-copy">
+            <h3>BESET Collective · experiencia completa</h3>
+            <p>Una muestra del formato expandido del colectivo, con fuerza rítmica, despliegue escénico y una experiencia inmersiva para el público. <a href="https://besetibiza.wixsite.com/beset" target="_blank">Conoce más</a></p>
+          </div>
+          <div class="embed-shell tall-embed">
+            <div class="embed-head">
+              <span>BESET Collective</span>
+              <a href="https://www.instagram.com/reel/DT49By5DROC/?igsh=MWZ4cGxweWk4Z3Y3cw==" target="_blank" rel="noopener noreferrer">Abrir en Instagram</a>
+            </div>
+            <div class="embed-frame insta-lazy" data-src="https://www.instagram.com/reel/DT49By5DROC/embed/captioned/">
+              <div class="embed-placeholder">Cargando vídeo vertical…</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card glass">
+          <div class="video-copy">
+            <h3>DUNDUN Dance · Naty Botta</h3>
+            <p>Danza y percusión en un formato de alta presencia corporal, con raíz, dinamismo y una invitación directa al movimiento compartido.</p>
+          </div>
+          <div class="embed-shell tall-embed">
+            <div class="embed-head">
+              <span>DUNDUN Dance</span>
+              <a href="https://www.instagram.com/reel/DCWNI1OIcoV/?igsh=MTQ1a3Y1dm5wbjE5dg==" target="_blank" rel="noopener noreferrer">Abrir en Instagram</a>
+            </div>
+            <div class="embed-frame insta-lazy" data-src="https://www.instagram.com/reel/DCWNI1OIcoV/embed/captioned/">
+              <div class="embed-placeholder">Cargando vídeo vertical…</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="presupuestos">
+      <div class="section-head">
+        <h2>Presupuestos orientativos</h2>
+        <p>Animación e instrumentos a cargo de DUNDUN TRACATRÁN. Posibilidad de alquiler de equipos de sonido según especificaciones.</p>
+      </div>
+
+      <div class="price-grid">
+        <article class="price-card glass">
+          <h3>Conciencia Rítmica</h3>
+          <div class="small">Hasta 65/70 participantes · 2 facilitadores</div>
+          <div class="price">560€ + IVA</div>
+          <p>Incluye taller base de bodypercussion, danza y voz. Duración orientativa: 1h / 1:30h.</p>
+        </article>
+        <article class="price-card glass">
+          <h3>Taller Bodypercussion + Dun Dun Dance</h3>
+          <div class="small">Hasta 65/70 participantes · 2/3 facilitadores</div>
+          <div class="price">920€ + IVA</div>
+          <p>Incluye experiencia instrumental, danza y percusión en vivo. Duración orientativa: 1h / 1:30h.</p>
+        </article>
+        <article class="price-card glass">
+          <h3>B. SET - Actuación musical</h3>
+          <div class="small">4 artistas · formato multiformato participativo</div>
+          <div class="price">800€ + IVA</div>
+          <p>Formato dinámico, bailable e interactivo con cierre de alto impacto. Duración orientativa: 1h / 1:15h.</p>
+        </article>
+        <article class="price-card glass">
+          <h3>BESET COLLECTIVE FULL Experience</h3>
+          <div class="small">8 a 12 artistas · actuación musical participativa</div>
+          <div class="price">1800€ + IVA</div>
+          <p>Despliegue completo del colectivo con experiencia ampliada y gran potencia escénica. Duración orientativa: 1:30h.</p>
+        </article>
+      </div>
+
+      <div class="cta-banner glass">
+        <h3>¿Creamos una propuesta única para tu evento?</h3>
+        <p>Podemos adaptar formato, duración, número de artistas y grado de participación. Escríbenos para diseñar la experiencia ideal o reservar directamente.</p>
+        <a class="btn btn-primary" href="#contacto">Contactar ahora</a>
+      </div>
+    </section>
+
+    <section id="equipo">
+      <div class="section-head">
+        <h2>Equipo y disciplinas</h2>
+        <p>Una propuesta impulsada por experiencia docente, creación escénica y dinamización colectiva.</p>
+      </div>
+
+      <div class="team-grid three-up">
+        <article class="bio-card glass order-ravi">
+          <div class="bio-media media-frame" data-fallback="Ravi Svelto">
+            <img alt="Ravi Svelto" src="images/ravifront.jpg" onerror="handleImageFallback(this)" />
+          </div>
+          <h3>Ravi Svelto</h3>
+          <p>Músico y facilitador dedicado al ritmo desde la infancia. Creador de Conciencia Rítmica, A Ritmo de Vida y Batucaste, y parte del equipo directivo de BESET Collective.</p>
+          <p>Especializado en percusión corporal, facilitación de grupos y composición musical improvisada en vivo para todo tipo de públicos.</p>
+        </article>
+
+        <article class="bio-card glass order-naty featured-bio">
+          <div class="bio-media media-frame" data-fallback="Natalia Botta">
+            <img alt="Natalia Botta" src="images/natyCV.JPG" onerror="handleImageFallback(this)" />
+          </div>
+          <h3>Natalia Botta</h3>
+          <p>Bailarina especializada en danzas y percusión de origen africano, con especialización en Dundun Dance y más de 20 años de experiencia en docencia.</p>
+          <p>Creadora del Ballet Afro Municipal en Buenos Aires y directora de la Escuela de Danza y Percusión Africana Wontanara Ibiza.</p>
+        </article>
+
+        <article class="bio-card glass order-louki">
+          <div class="bio-media media-frame" data-fallback="Louki Jambé">
+            <img alt="Louki Jambé" src="images/louki CV.jpeg" onerror="handleImageFallback(this)" />
+          </div>
+          <h3>Louki Jambé</h3>
+          <p>Músico, facilitador y creador de comunidad a través del ritmo, la improvisación y el movimiento, con más de veinte años desarrollando proyectos musicales y formativos a nivel internacional.</p>
+          <p>Pionero en Ibiza en la práctica de percusión corporal, música en círculo y lenguaje de ritmo con señas aplicado a la improvisación colectiva.</p>
+        </article>
+      </div>
+
+      <div class="discipline-grid">
+        <article class="discipline-card glass">
+          <h3>Percusión corporal y método BAPNE</h3>
+          <p>Uso del cuerpo y la voz para experimentar el ritmo de forma simple y progresiva. El error se integra como parte del juego, el aprendizaje y la cohesión del grupo.</p>
+        </article>
+        <article class="discipline-card glass">
+          <h3>Dundun Dance</h3>
+          <p>Disciplina en la que danza y percusión se integran en un mismo lenguaje. Los tambores estructuran el pulso y el cuerpo traduce esos ritmos en movimiento.</p>
+        </article>
+        <article class="discipline-card glass">
+          <h3>Lenguaje de ritmo con señas</h3>
+          <p>Sistema de dirección musical en tiempo real mediante gestos. Favorece creatividad, inclusión, liderazgo compartido y cooperación en contextos educativos y comunitarios.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="referencias">
+      <div class="section-head">
+        <h2>Referencias y enlaces</h2>
+        <p>Ve nuestro trabajo.</p>
+      </div>
+
+      <div class="links-panel glass">
+        <a class="link-pill" href="https://www.instagram.com/reel/C7o6atQN4oI/?igsh=bjJqY2xwYmdkdTF0" target="_blank" rel="noopener noreferrer">WAAM</a>
+        <a class="link-pill" href="https://www.instagram.com/reel/C4h8x0vN9vl/?igsh=MTFta2N4c3Y3Y3BvZA==" target="_blank" rel="noopener noreferrer">Conciencia Rítmica</a>
+        <a class="link-pill" href="https://www.instagram.com/reel/DT49By5DROC/?igsh=MWZ4cGxweWk4Z3Y3cw==" target="_blank" rel="noopener noreferrer">BESET Collective Full Experience</a>
+        <a class="link-pill" href="https://www.instagram.com/reel/DCWNI1OIcoV/?igsh=MTQ1a3Y1dm5wbjE5dg==" target="_blank" rel="noopener noreferrer">DUNDUN Dance · Naty Botta</a>
+        <a class="link-pill" href="https://youtu.be/dJHpMf28RtI?si=K7ZPIoosBFpr8IDV" target="_blank" rel="noopener noreferrer">Clase interactiva en eventos</a>
+        <a class="link-pill" href="https://youtu.be/crfvHlTZHUc?si=d37X2gITSDSkv7uJ" target="_blank" rel="noopener noreferrer">Percusión con elementos no convencionales</a>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="section-head">
+        <h2>Contacto</h2>
+        <p>Reserva, consulta disponibilidad o escríbenos para diseñar una experiencia a medida.</p>
+      </div>
+
+      <div class="contact-grid">
+        <article class="contact-card glass">
+          <h3>DUNDUN TRACATRÁN</h3>
+          <p class="contact-lead">Hablemos de tu evento.</p>
+          <div class="contact-list">
+            <a href="mailto:sveltoravi@gmail.com">sveltoravi@gmail.com</a>
+            <a href="mailto:bailarina@gmail.com">bailarina@gmail.com</a>
+            <a href="tel:+34634094815" target="_blank" rel="noopener noreferrer">+34 634 094 815</a>
+          </div>
+        </article>
+
+        <article class="contact-card glass">
+          <h3>Personas de contacto</h3>
+          <div class="people-links">
+            <a href="https://www.instagram.com/ravisvelto?igsh=MTQ1Nzc4cmF5NnlhZA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Ravi Svelto · Instagram</a>
+            <a href="https://www.instagram.com/natybottadanza?igsh=YXJ6bmhvaG1iemRp" target="_blank" rel="noopener noreferrer">Natalia Botta · Instagram</a>
+            <a href="https://www.instagram.com/loukidjambe?igsh=MTZidWFpMG56Y2ZrbA==" target="_blank" rel="noopener noreferrer">Louki Jambé · Instagram</a>
+          </div>
+        </article>
+
+        <article class="contact-card glass download-card">
+          <h3>Descargas</h3>
+          <p>También puedes guardar o compartir esta versión en PDF.</p>
+          <a class="btn btn-secondary" href="dundun_tracatran_web_v2.pdf" download>Descargar PDF de la web</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-box glass">
+      <div>
+        <strong>©2026 DUNDUN TRACATRÁN - Ravi Svelto, Natalia Botta y Louki Jambé.</strong><br />
+        Todos los derechos reservados.
+      </div>
+      <div class="footer-actions">
+        <a class="btn btn-secondary" href="https://www.instagram.com/besetcollective?igsh=amp4c2VwZjN3NGF4" target="_blank" rel="noopener noreferrer">Instagram · @besetcollective</a>
+        <a class="btn btn-secondary" href="#inicio">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function handleImageFallback(img) {
+      const frame = img.closest('.media-frame');
+      if (!frame) return;
+      frame.classList.add('is-missing');
+      img.remove();
+      if (!frame.querySelector('.missing-label')) {
+        const label = document.createElement('div');
+        label.className = 'missing-label';
+        label.textContent = frame.dataset.fallback || '';
+        frame.appendChild(label);
+      }
+    }
+
+    const toggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('siteNav');
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      nav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          nav.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    const embedObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const wrapper = entry.target;
+        if (wrapper.dataset.loaded) return;
+        const iframe = document.createElement('iframe');
+        iframe.src = wrapper.dataset.src;
+        iframe.loading = 'lazy';
+        iframe.allow = 'autoplay; encrypted-media; picture-in-picture';
+        iframe.setAttribute('allowfullscreen', '');
+        iframe.title = 'Instagram reel';
+        wrapper.innerHTML = '';
+        wrapper.appendChild(iframe);
+        wrapper.dataset.loaded = 'true';
+        observer.unobserve(wrapper);
+      });
+    }, { rootMargin: '220px 0px' });
+
+
+    document.querySelectorAll('.insta-lazy').forEach(node => embedObserver.observe(node));
+
+    document.querySelectorAll('[data-video-player]').forEach(player => {
+      const video = player.querySelector('video');
+      const cover = player.querySelector('.video-cover');
+      if (!video || !cover) return;
+
+      const startVideo = () => {
+        player.classList.add('is-playing');
+        const playPromise = video.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(() => {
+            player.classList.remove('is-playing');
+          });
+        }
+      };
+
+      cover.addEventListener('click', startVideo);
+      video.addEventListener('play', () => player.classList.add('is-playing'));
+      video.addEventListener('pause', () => {
+        if (video.currentTime <= 0.1 || video.ended) {
+          player.classList.remove('is-playing');
+        }
+      });
+      video.addEventListener('ended', () => player.classList.remove('is-playing'));
+    });
+
+
+
+
+      next?.addEventListener('click', () => {
+        updateCarousel(index + 1);
+        startAuto();
+      });
+
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', () => {
+          updateCarousel(i);
+          startAuto();
+        });
+      });
+
+      carousel.addEventListener('mouseenter', stopAuto);
+      carousel.addEventListener('mouseleave', startAuto);
+      carousel.addEventListener('touchstart', stopAuto, { passive: true });
+      carousel.addEventListener('touchend', startAuto, { passive: true });
+
+      updateCarousel(0);
+      startAuto();
+    });
+
+
+    document.querySelectorAll('[data-hero-video-player]').forEach(player => {
+      const video = player.querySelector('.hero-video');
+      const overlay = player.querySelector('.hero-video-overlay');
+      if (!video || !overlay) return;
+
+      const startMuted = () => {
+        video.muted = true;
+        video.controls = false;
+        const p = video.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+      };
+
+      const enableSoundAndControls = () => {
+        video.muted = false;
+        video.controls = true;
+        player.classList.add('is-interacted');
+        overlay.classList.add('is-hidden');
+        const p = video.play();
+        if (p && typeof p.catch === 'function') {
+          p.catch(() => {
+            video.muted = true;
+          });
+        }
+      };
+
+      startMuted();
+      overlay.addEventListener('click', enableSoundAndControls);
+      video.addEventListener('click', () => {
+        if (!player.classList.contains('is-interacted')) {
+          enableSoundAndControls();
+        }
+      });
+    });
+
+
+  </script>
+</body>
+</html>
