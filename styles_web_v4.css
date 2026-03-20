@@ -530,7 +530,7 @@ h1 {
   .tall-embed .embed-frame { min-height: 480px; }
   .embed-head { flex-direction: column; align-items: flex-start; }
   .hero-badge {
-    position: static;
+    /* position: static; */
     margin: 14px;
   }
   .hero-media img { min-height: 300px; }
@@ -708,4 +708,20 @@ video {
     height: 40px;
     font-size: 1.5rem;
   }
+  .media-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+.format-media {
+    margin-bottom: 16px;
+    min-height: 260px;
+    height: 300px;
+}
+.hero-badge {
+        margin: 5px;
+        font-size: 10px;
+    }
 }
